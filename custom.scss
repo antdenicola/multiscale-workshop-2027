@@ -14,3 +14,6 @@ $font-family-sans-serif: "Inter", system-ui, -apple-system, "Segoe UI", sans-ser
 .form-msg.ok { display: block; background: #e3f6e8; color: #1c5b30; }
 .form-msg.err { display: block; background: #fde8e8; color: #8a1c1c; }
 .hp { position: absolute; left: -9999px; }
+.navbar-brand .navbar-logo { max-height: 48px; width: auto; margin-right: 150px; }
+@media (max-width: 991.98px) { .navbar-brand .navbar-logo { margin-right: 1rem; } }
+#title-block-header, .quarto-title-block { margin-top: 3rem; }
