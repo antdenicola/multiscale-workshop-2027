@@ -1,0 +1,42 @@
+---
+title: "Multiscale Modeling and Simulation of Soft and Functional Materials"
+subtitle: "From Molecular Interfaces to Complex Systems"
+toc: false
+---
+
+::: hero
+![](images/workshop-hero.png){fig-alt="Atomistic, coarse-grained and continuum representations of a soft material"}
+:::
+
+**International workshop · 8–9 February 2027 · Naples, Italy** *(venue to be announced)*
+
+[Register now](register.qmd){.btn .btn-primary .btn-lg} [See the programme](programme.qmd){.btn .btn-outline-primary .btn-lg}
+
+## About the workshop
+
+The workshop brings together Italian and international research groups working on computational modelling and simulation of soft and functional materials, molecular systems, interfaces and complex materials.
+
+It aims to foster dialogue between computational physics, theoretical chemistry, materials science and engineering, with particular attention to:
+
+- atomistic and multiscale methodologies;
+- modelling of interfaces and heterogeneous systems;
+- the structure–property relationship;
+- the integration of simulation, theory and experimental results.
+
+The two days are organised as scientific presentations, thematic discussions and a closing session dedicated to possible collaborations and joint initiatives. The participation of groups from Italian universities and Columbia University gives the event a clear international dimension.
+
+## Key information
+
+| | |
+|---|---|
+| **Dates** | 8–9 February 2027 |
+| **Format** | Scientific talks, thematic discussions, closing session on collaborations |
+| **Expected size** | Small, focused meeting (about 15 participants) |
+| **Organised by** | DICMAPI, Università degli Studi di Napoli Federico II |
+
+## Organising committee
+
+- **Antonio De Nicola** — DICMAPI, organisational coordination
+- **Giuseppe Milano** — DICMAPI, scientific and organisational coordination
+- **Giuseppe Mensitieri** — DICMAPI, scientific and organisational support
+- **Giuseppe Scherillo** — DICMAPI, scientific and organisational support

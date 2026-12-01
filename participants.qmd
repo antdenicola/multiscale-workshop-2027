@@ -1,0 +1,17 @@
+---
+title: "Participants"
+---
+
+Groups and speakers involved in the workshop. Roles marked <span class="badge-tbc">to be confirmed</span> are not yet final.
+
+| Name | Affiliation | Role |
+|---|---|---|
+| Giuseppe Milano | DICMAPI, Università degli Studi di Napoli Federico II | Scientific committee / speaker |
+| Antonio De Nicola | DICMAPI, Università degli Studi di Napoli Federico II | Organiser / speaker |
+| Giuseppe Scherillo | DICMAPI, Università degli Studi di Napoli Federico II | Scientific committee / speaker |
+| Giuseppe Mensitieri | DICMAPI, Università degli Studi di Napoli Federico II | Participating group <span class="badge-tbc">role TBC</span> |
+| Gianluca Lattanzi | Dipartimento di Fisica, Università di Trento | Participating group <span class="badge-tbc">speaker TBC</span> |
+| Gianmarco Munaò | Università degli Studi di Messina | Participating group <span class="badge-tbc">speaker TBC</span> |
+| Sanat Kumar | Columbia University, USA | Participating group <span class="badge-tbc">speaker TBC</span> |
+| Antonio Baldanza | Scuola Superiore Meridionale | Participating group <span class="badge-tbc">speaker TBC</span> |
+| Cosimo Biondi | Università Mercatorum | Participating group <span class="badge-tbc">speaker TBC</span> |

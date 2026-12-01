@@ -1,0 +1,29 @@
+---
+title: "Programme"
+---
+
+::: callout-note
+The programme is provisional. Speakers will be assigned to sessions once titles and confirmations are received.
+:::
+
+## Monday, 8 February 2027
+
+| Time | Activity |
+|---|---|
+| 09:00–09:30 | Registration and opening |
+| 09:30–11:00 | **Session I** — Molecular simulation methods and multiscale modelling |
+| 11:00–11:30 | *Coffee break* |
+| 11:30–13:00 | **Session II** — Soft materials, polymers and complex systems |
+| 13:00–14:00 | *Lunch break* |
+| 14:00–15:30 | **Session III** — Interfaces, surfaces and functional materials |
+| 15:30–16:00 | *Coffee break* |
+| 16:00–17:30 | Scientific discussion and collaboration perspectives |
+
+## Tuesday, 9 February 2027
+
+| Time | Activity |
+|---|---|
+| 09:00–10:30 | **Session IV** — Computational approaches and interdisciplinary applications |
+| 10:30–11:00 | *Coffee break* |
+| 11:00–12:30 | **Session V** — Group presentations and discussion |
+| 12:30–13:00 | Conclusions and planning of joint activities |

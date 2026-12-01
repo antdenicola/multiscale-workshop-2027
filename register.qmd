@@ -1,0 +1,81 @@
+---
+title: "Registration"
+---
+
+Registration is free and required for planning purposes (seating, coffee breaks). Please register by the deadline announced on this page.
+
+<form id="reg-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+  <label for="name">Full name *</label>
+  <input type="text" id="name" name="name" required autocomplete="name">
+
+  <label for="email">Email *</label>
+  <input type="email" id="email" name="email" required autocomplete="email">
+
+  <label for="affiliation">Affiliation *</label>
+  <input type="text" id="affiliation" name="affiliation" required autocomplete="organization">
+
+  <label for="position">Position</label>
+  <select id="position" name="position">
+    <option value="">Select…</option>
+    <option>Professor / Researcher</option>
+    <option>Postdoctoral researcher</option>
+    <option>PhD student</option>
+    <option>Master's student</option>
+    <option>Industry</option>
+    <option>Other</option>
+  </select>
+
+  <label for="days">Attendance *</label>
+  <select id="days" name="days" required>
+    <option value="">Select…</option>
+    <option>Both days (8–9 February)</option>
+    <option>8 February only</option>
+    <option>9 February only</option>
+  </select>
+
+  <label for="talk">Would you like to present a talk or poster?</label>
+  <select id="talk" name="contribution">
+    <option>No, attendance only</option>
+    <option>Talk</option>
+    <option>Poster</option>
+  </select>
+
+  <label for="title">Proposed title (if any)</label>
+  <input type="text" id="title" name="title">
+
+  <label for="diet">Dietary requirements (coffee breaks)</label>
+  <input type="text" id="diet" name="dietary">
+
+  <label for="notes">Notes</label>
+  <textarea id="notes" name="notes" rows="3"></textarea>
+
+  <label class="check"><input type="checkbox" name="privacy" required>
+    <span>I agree that my data will be used only to organise this workshop and deleted afterwards. *</span></label>
+
+  <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off">
+  <input type="hidden" name="_subject" value="New registration — Multiscale Modeling Workshop 2027">
+
+  <button type="submit" id="submit-btn">Register</button>
+  <div id="form-msg" role="status"></div>
+</form>
+
+<script>
+document.getElementById('reg-form').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const f = e.target, btn = document.getElementById('submit-btn'), msg = document.getElementById('form-msg');
+  if (f.action.includes('YOUR_FORM_ID')) {
+    msg.className = 'err';
+    msg.textContent = 'The registration form is not yet connected to a backend. Please contact the organisers.';
+    return;
+  }
+  btn.disabled = true; msg.className = ''; msg.style.display = 'none';
+  try {
+    const r = await fetch(f.action, { method: 'POST', body: new FormData(f), headers: { Accept: 'application/json' } });
+    if (r.ok) { f.reset(); msg.className = 'ok'; msg.textContent = 'Thank you! Your registration has been received.'; }
+    else throw new Error();
+  } catch (_) {
+    msg.className = 'err'; msg.textContent = 'Something went wrong. Please try again or contact the organisers.';
+  }
+  btn.disabled = false;
+});
+</script>

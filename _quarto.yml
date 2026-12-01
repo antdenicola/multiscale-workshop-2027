@@ -1,0 +1,28 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Multiscale Modeling Workshop 2027"
+  description: "International workshop, 8–9 February 2027 — Multiscale Modeling and Simulation of Soft and Functional Materials"
+  favicon: images/favicon.png
+  navbar:
+    background: "#06122a"
+    foreground: "#ffffff"
+    left:
+      - text: "Home"
+        href: index.qmd
+      - text: "Programme"
+        href: programme.qmd
+      - text: "Participants"
+        href: participants.qmd
+      - text: "Register"
+        href: register.qmd
+  page-footer:
+    center: "Workshop organised by DICMAPI, Università degli Studi di Napoli Federico II"
+
+format:
+  html:
+    theme: [cosmo, custom.scss]
+    toc: true
+    lang: en
