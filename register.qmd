@@ -2,7 +2,7 @@
 title: "Registration"
 ---
 
-Registration is free and required for planning purposes (seating, coffee breaks). Please register by the deadline announced on this page.
+Registration is free and required for planning purposes (seating and coffee breaks). Please register by the deadline announced on this page.
 
 <form id="reg-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
   <label for="name">Full name *</label>
@@ -25,14 +25,6 @@ Registration is free and required for planning purposes (seating, coffee breaks)
     <option>Other</option>
   </select>
 
-  <label for="days">Attendance *</label>
-  <select id="days" name="days" required>
-    <option value="">Select…</option>
-    <option>Both days (8–9 February)</option>
-    <option>8 February only</option>
-    <option>9 February only</option>
-  </select>
-
   <label for="talk">Would you like to present a talk or poster?</label>
   <select id="talk" name="contribution">
     <option>No, attendance only</option>
@@ -42,9 +34,6 @@ Registration is free and required for planning purposes (seating, coffee breaks)
 
   <label for="title">Proposed title (if any)</label>
   <input type="text" id="title" name="title">
-
-  <label for="diet">Dietary requirements (coffee breaks)</label>
-  <input type="text" id="diet" name="dietary">
 
   <label for="notes">Notes</label>
   <textarea id="notes" name="notes" rows="3"></textarea>

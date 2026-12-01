@@ -14,4 +14,3 @@ Groups and speakers involved in the workshop. Roles marked <span class="badge-tb
 | Gianmarco Munaò | Università degli Studi di Messina | Participating group <span class="badge-tbc">speaker TBC</span> |
 | Sanat Kumar | Columbia University, USA | Participating group <span class="badge-tbc">speaker TBC</span> |
 | Antonio Baldanza | Scuola Superiore Meridionale | Participating group <span class="badge-tbc">speaker TBC</span> |
-| Cosimo Biondi | Università Mercatorum | Participating group <span class="badge-tbc">speaker TBC</span> |
