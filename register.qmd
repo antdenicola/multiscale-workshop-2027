@@ -15,7 +15,7 @@ The early bird rate applies to payments made by 14 December 2026.
 
 ## Registration form
 
-<form id="reg-form" class="ws-form" action="https://formspree.io/f/myewqalg" method="POST">
+<form id="reg-form" class="ws-form" action="https://formspree.io/f/mzernjbd" method="POST">
   <label for="name">Full name *</label>
   <input type="text" id="name" name="name" required autocomplete="name">
 
