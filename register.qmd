@@ -61,7 +61,7 @@ document.querySelectorAll('form.ws-form').forEach((f) => f.addEventListener('sub
   e.preventDefault();
   const btn = f.querySelector('button[type=submit]'), msg = f.querySelector('.form-msg');
   const okText = 'Thank you! Your registration has been received.';
-  if (f.action.includes('myewqalg')) {
+  if (f.action.includes('YOUR_FORM_ID')) {
     msg.className = 'form-msg err';
     msg.textContent = 'This form is not yet connected to a backend. Please contact the organisers.';
     return;
